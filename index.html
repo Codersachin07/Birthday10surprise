@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sanju 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:linear-gradient(135deg,#ffc0cb,#ff9ecb);overflow:hidden;}
+
+.hearts,.stars,.compliment{pointer-events:none;}
+
+.page{position:absolute;top:0;left:0;width:100vw;height:100vh;display:none;justify-content:center;align-items:center;flex-direction:column;text-align:center;padding:30px;z-index:10;}
+.page.active{display:flex;animation:fade 0.9s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+
+h1{font-family:'Great Vibes',cursive;font-size:4.8rem;color:#c7006a;text-shadow:0 0 45px rgba(255,0,128,0.6);} 
+.subtitle{font-family:'Playfair Display',serif;font-size:1.8rem;color:#6b003b;margin-top:15px;max-width:900px;}
+
+button{padding:18px 55px;border:none;border-radius:50px;background:linear-gradient(135deg,#ff2e88,#ff6fb5);color:white;font-size:1.3rem;cursor:pointer;margin-top:35px;box-shadow:0 25px 70px rgba(255,0,128,0.35);transition:0.3s;z-index:20;}
+button:hover{transform:scale(1.08);box-shadow:0 35px 90px rgba(255,0,128,0.6);} 
+
+/* Floating Hearts */
+.hearts{position:fixed;width:100%;height:100%;z-index:1;overflow:hidden;}
+.heart{position:absolute;bottom:-20px;color:#ff2e88;animation:rise 10s linear infinite;opacity:0.7;}
+@keyframes rise{0%{transform:translateY(0);}100%{transform:translateY(-120vh);opacity:0;}}
+
+/* ===== FINAL PREMIUM CAKE (STRAIGHT + ELEGANT) ===== */
+.cake-scene{display:flex;flex-direction:column;align-items:center;gap:30px;}
+
+.cake-wrapper{position:relative;width:340px;height:380px;display:flex;justify-content:center;align-items:flex-end;perspective:800px;}
+
+.cake-plate{
+width:380px;height:38px;background:linear-gradient(145deg,#ffffff,#ffd6e8);
+border-radius:50px;box-shadow:0 18px 45px rgba(0,0,0,0.25);
+}
+
+.cake{
+position:absolute;bottom:25px;display:flex;flex-direction:column;align-items:center;
+animation:cakeFloat 4s ease-in-out infinite;
+transform:rotateX(0deg) rotateY(0deg); /* perfectly straight now */
+}
+
+@keyframes cakeFloat{50%{transform:translateY(-12px) rotateX(0deg) rotateY(0deg);} }
+
+.layer{
+width:270px;height:85px;border-radius:28px;
+background:linear-gradient(145deg,#ff7eb3,#ffb3d9);
+box-shadow:0 15px 35px rgba(0,0,0,0.25);
+position:relative;
+border:3px solid rgba(255,255,255,0.5);
+}
+
+.layer.middle{
+width:230px;background:linear-gradient(145deg,#ff9ccc,#ffd1ec);margin-top:-18px;
+}
+
+.layer.top{
+width:190px;background:linear-gradient(145deg,#ffc2e6,#ffe4f5);margin-top:-18px;
+}
+
+/* Premium dripping frosting */
+.layer::before{
+content:"";
+position:absolute;
+top:-14px;left:0;width:100%;height:22px;
+background:radial-gradient(circle at 15% 0,#fff 42%,transparent 43%),
+           radial-gradient(circle at 45% 0,#fff 42%,transparent 43%),
+           radial-gradient(circle at 75% 0,#fff 42%,transparent 43%);
+filter:drop-shadow(0 5px 8px rgba(255,182,193,0.6));
+}
+
+/* Candle upgraded */
+.candle{
+position:absolute;top:-95px;left:50%;transform:translateX(-50%);
+width:20px;height:95px;border-radius:8px;
+background:linear-gradient(#ffffff,#ffeaea);
+box-shadow:0 8px 20px rgba(0,0,0,0.25);
+cursor:pointer;
+}
+
+.flame{
+position:absolute;top:-42px;left:50%;transform:translateX(-50%);
+width:28px;height:40px;border-radius:50%;
+background:radial-gradient(circle,#fff7b0 10%,#ffb300 55%,#ff6a00 100%);
+box-shadow:0 0 30px #ffb300,0 0 70px rgba(255,140,0,0.9);
+animation:flicker 0.18s infinite;
+}
+
+@keyframes flicker{50%{transform:translateX(-50%) scale(1.25);} }
+
+.smoke{
+position:absolute;width:20px;height:20px;background:rgba(210,210,210,0.75);
+border-radius:50%;top:-35px;left:50%;transform:translateX(-50%);
+animation:smokeRise 3s forwards;
+}
+
+@keyframes smokeRise{to{transform:translate(-50%,-140px) scale(1.8);opacity:0;}}
+
+/* ===== LUXURY AUTO SLIDER GALLERY ===== */ */
+.slider-container{
+width:90%;overflow:hidden;margin-top:40px;position:relative;
+}
+
+.slider-track{
+display:flex;gap:40px;animation:autoSlide 18s linear infinite;
+}
+
+.slider-container:hover .slider-track{
+animation-play-state:paused;
+}
+
+@keyframes autoSlide{
+0%{transform:translateX(0);} 
+100%{transform:translateX(-50%);} 
+}
+
+.memory-card{
+min-width:300px;background:white;padding:15px;border-radius:25px;
+box-shadow:0 20px 50px rgba(0,0,0,0.25);transition:0.4s;
+}
+
+.memory-card img{
+width:100%;height:260px;object-fit:cover;border-radius:20px;
+}
+
+.memory-card span{
+display:block;margin-top:12px;font-family:'Playfair Display';
+color:#b30059;font-size:1.3rem;
+}
+
+.memory-card:hover{transform:scale(1.08) translateY(-8px);} 
+
+/* Quiz UI */
+.quiz-card{width:600px;background:linear-gradient(145deg,#ffffff,#ffe6f2);padding:45px;border-radius:35px;box-shadow:0 35px 90px rgba(0,0,0,0.25);} 
+.option{background:white;padding:18px;border-radius:18px;margin:12px 0;cursor:pointer;transition:0.3s;border:2px solid transparent;}
+.option:hover{transform:translateX(8px);border:2px solid #ff69b4;background:#fff0f7;} 
+
+.cursor-heart{position:fixed;pointer-events:none;font-size:22px;z-index:9999;}
+</style>
+</head>
+<body>
+
+<audio id="bgMusic" loop preload="auto">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hearts" id="hearts"></div>
+<div class="cursor-heart" id="cursorHeart">💗</div>
+
+<!-- PAGE 1 -->
+<div class="page active" id="p1">
+<h1>Happy Birthday Beautiful, Sanju 💖</h1>
+<p class="subtitle">A cinematic surprise made only for you ✨</p>
+<button id="startBtn">Start the Celebration 💕</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="p2">
+<h1>🌳🌸</h1>
+<div class="subtitle" id="counterText"></div>
+<button onclick="nextPage(3)">Next ➜</button>
+</div>
+
+<!-- PAGE 3 FIXED CAKE -->
+<div class="page" id="p3">
+<div class="cake-scene">
+<div class="cake-wrapper">
+<div class="cake-plate"></div>
+<div class="cake">
+<div class="layer"></div>
+<div class="layer middle"></div>
+<div class="layer top">
+<div class="candle" id="candle">
+<div class="flame" id="flame"></div>
+</div>
+</div>
+</div>
+</div>
+<h1 id="cakeText" style="display:none;">Your Wish Has Been Sent to the Stars ✨🎂</h1>
+</div>
+<button onclick="nextPage(4)">Next ➜</button>
+</div>
+
+<!-- PAGE 4 QUIZ -->
+<div class="page" id="p4">
+<h1>Let’s Play Our Quiz 💗</h1>
+<div class="quiz-card" id="quizCard"></div>
+<button onclick="nextPage(5)">Next ➜</button>
+</div>
+
+<!-- PAGE 5 AUTO SLIDER MEMORIES -->
+<div class="page" id="p5">
+<h1>Our Minecraft Memories 📸</h1>
+<p class="subtitle">Our world, our house, our moments 💞</p>
+
+<div class="slider-container">
+  <div class="slider-track">
+    <div class="memory-card"><img src="photo1.jpg"><span>Our Special House 🏡</span></div>
+    <div class="memory-card"><img src="photo2.jpg"><span>Us Together 🎮💗</span></div>
+    <div class="memory-card"><img src="photo3.jpg"><span>Little Moments ✨</span></div>
+    <div class="memory-card"><img src="photo4.jpg"><span>Memories We Made 💖</span></div>
+    <!-- duplicate for smooth loop -->
+    <div class="memory-card"><img src="photo1.jpg"></div>
+    <div class="memory-card"><img src="photo2.jpg"></div>
+  </div>
+</div>
+
+<button onclick="nextPage(6)">Next ➜</button>
+</div>
+
+<script>
+const music=document.getElementById('bgMusic');
+document.getElementById('startBtn').onclick=()=>{music.play().catch(()=>{});nextPage(2);startCounter();};
+
+function nextPage(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('p'+n).classList.add('active');}
+
+const birthDate=new Date('2010-02-22T00:00:00');
+function startCounter(){setInterval(()=>{
+const now=new Date();
+const diff=now-birthDate;
+const h=Math.floor(diff/3600000);
+const m=Math.floor(diff/60000)%60;
+const s=Math.floor(diff/1000)%60;
+document.getElementById('counterText').innerText=`The world got luckier since ${h.toLocaleString()} hours, ${m} minutes, ${s} seconds ✨`;
+},1000);} 
+
+/* Candle fix */
+const flame=document.getElementById('flame');
+const candle=document.getElementById('candle');
+flame.onclick=()=>{
+flame.style.display='none';
+for(let i=0;i<3;i++){
+const smoke=document.createElement('div');
+smoke.className='smoke';
+candle.appendChild(smoke);
+}
+document.getElementById('cakeText').style.display='block';
+};
+
+/* Quiz */
+const quiz=[
+{q:"Where was our first interaction?",o:["Youth Parliament","Teacher's Day","Sports Day"]},
+{q:"Which series we watched together?",o:["Train to Busan","Untamed","All of Us Are Dead"]},
+{q:"Which game we play together?",o:["Free Fire","Township and Minecraft","Call of Duty"]}
+];
+let qi=0;
+function loadQuiz(){
+if(qi>=quiz.length){quizCard.innerHTML="<h2>You know our story perfectly 💖</h2>";return;}
+quizCard.innerHTML=`<h2>${quiz[qi].q}</h2>`+quiz[qi].o.map(opt=>`<div class='option' onclick='qi++;loadQuiz()'>${opt}</div>`).join('');
+}
+loadQuiz();
+
+/* Hearts */
+setInterval(()=>{const h=document.createElement('div');h.className='heart';h.innerHTML='❤';h.style.left=Math.random()*100+'vw';document.getElementById('hearts').appendChild(h);setTimeout(()=>h.remove(),10000);},500);
+
+/* Cursor heart */
+const cursor=document.getElementById('cursorHeart');
+window.addEventListener('mousemove',e=>{cursor.style.left=e.clientX+10+'px';cursor.style.top=e.clientY+10+'px';});
+</script>
+
+
+<!-- ENHANCED ENVELOPE PAGE -->
+<div class="page" id="p6">
+  <div class="envelope-container" onclick="openLetter()">
+    <div class="envelope">💌</div>
+    <p class="subtitle">A special letter just for you ✨</p>
+  </div>
+
+  <div class="letter-screen" id="letterScreen">
+    <div class="letter-box">
+      <p>
+      Happy Birthday, Sanju 🎀<br><br>
+      Wishing you a day filled with happiness, laughter, and all the little moments that make you smile. 
+      You are a truly kind and wonderful person, and knowing you has made many days brighter and more special in the simplest ways.<br><br>
+      I genuinely appreciate our conversations, the memories we’ve made, and the comfort of having such a good friend like you. 
+      Your presence brings a calm and positive vibe that is rare and precious.<br><br>
+      May this year bring you success, peace, and countless beautiful memories. 
+      Stay happy, keep shining, and never stop being the lovely person you are.<br><br>
+      Have a very lovely birthday 💗
+      </p>
+    </div>
+  </div>
+</div>
+
+<style>
+/* ===== UNIQUE CINEMATIC ENVELOPE (UPGRADED UI) ===== */
+.envelope-container{
+display:flex;flex-direction:column;align-items:center;gap:25px;
+cursor:pointer;
+animation:floatEnvelope 3.5s ease-in-out infinite;
+}
+
+.envelope{
+font-size:9.5rem;
+background:linear-gradient(145deg,#ff9ecb,#ff5fa2);
+padding:25px 40px;border-radius:35px;
+box-shadow:0 25px 80px rgba(255,0,120,0.35);
+transition:0.4s ease;
+}
+
+.envelope:hover{
+transform:scale(1.12) rotate(-6deg);
+box-shadow:0 35px 100px rgba(255,0,120,0.6);
+}
+
+@keyframes floatEnvelope{50%{transform:translateY(-22px);} }
+
+.letter-screen{
+position:absolute;top:0;left:0;width:100%;height:100%;
+background:linear-gradient(135deg,#ffc0cb,#ffd6e8);
+display:none;justify-content:center;align-items:center;
+animation:fade 1s ease;
+backdrop-filter:blur(6px);
+}
+
+/* Smaller elegant centered letter (not full screen) */
+
+.letter-box{
+  width:70%;
+  max-width:750px;
+  background:linear-gradient(145deg,#ffffff,#fff0f7);
+  padding:55px 50px;
+  border-radius:30px;
+  box-shadow:0 40px 100px rgba(0,0,0,0.35);
+  font-size:1.5rem;
+  line-height:2.1;
+  font-family:'Playfair Display',serif;
+  color:#6b003b;
+}
+
+.letter-box p{
+  white-space:pre-wrap; /* preserves spaces + line breaks for typewriter */
+  word-break:break-word;
+  overflow-wrap:break-word;
+  font-size:1.55rem;
+  margin-top:10px;
+  letter-spacing:0.5px;
+  line-height:2.2;
+}
+
+/* Vertical slider (scroll) for letter */
+.letter-box{
+  overflow-y:auto;
+  scrollbar-width:thin;
+  scrollbar-color:#ff6fb5 #ffe6f2;
+}
+
+/* Custom scrollbar for laptop */
+.letter-box::-webkit-scrollbar{
+  width:8px;
+}
+.letter-box::-webkit-scrollbar-track{
+  background:#ffe6f2;
+  border-radius:20px;
+}
+.letter-box::-webkit-scrollbar-thumb{
+  background:linear-gradient(#ff9ecb,#ff2e88);
+  border-radius:20px;
+}
+  border:3px solid rgba(255,105,180,0.25);
+  position:relative;
+  animation:fade 1.2s ease;
+  text-align:left;
+  overflow:hidden;
+}
+width:70%;
+max-width:750px;
+background:linear-gradient(145deg,#ffffff,#fff0f7);
+padding:55px 50px;
+border-radius:30px;
+box-shadow:0 40px 100px rgba(0,0,0,0.35);
+font-size:1.5rem;
+line-height:2.1;
+font-family:'Playfair Display',serif;
+color:#6b003b;
+border:3px solid rgba(255,105,180,0.25);
+position:relative;
+animation:fade 1.2s ease;
+}
+
+.surprise-btn{
+margin-top:35px;
+padding:16px 45px;
+border:none;
+border-radius:40px;
+background:linear-gradient(135deg,#ff2e88,#ff6fb5);
+color:white;
+font-size:1.2rem;
+cursor:pointer;
+box-shadow:0 20px 60px rgba(255,0,128,0.4);
+transition:0.3s;
+}
+.surprise-btn:hover{transform:scale(1.08);box-shadow:0 30px 80px rgba(255,0,128,0.6);} 
+
+/* Final Surprise Star Screen */
+.final-screen{
+position:fixed;top:0;left:0;width:100%;height:100%;
+background:black;display:none;justify-content:center;align-items:center;
+flex-direction:column;z-index:999;
+overflow:hidden;
+}
+
+.star{
+position:absolute;width:3px;height:3px;background:white;border-radius:50%;
+animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{from{opacity:0.3;transform:scale(0.8);}to{opacity:1;transform:scale(1.4);}}
+
+.final-text{
+color:white;
+font-family:'Great Vibes',cursive;
+font-size:4.5rem;
+text-align:center;
+glow:0 0 25px white;
+animation:glowText 2s ease-in-out infinite alternate;
+}
+
+@keyframes glowText{
+from{text-shadow:0 0 15px #fff,0 0 30px #ff69b4;}
+to{text-shadow:0 0 35px #fff,0 0 60px #ff69b4;}
+}
+
+/* subtle decorative glow */
+.letter-box::before{
+content:"💗";
+position:absolute;top:-25px;right:-20px;font-size:3rem;opacity:0.25;
+}
+
+/* FLOATING COMPLIMENT BUBBLES */
+.compliment{
+position:fixed;bottom:-50px;background:linear-gradient(135deg,#ffffff,#ffe6f2);
+padding:12px 20px;border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+font-family:'Playfair Display';color:#b30059;
+animation:floatUp 8s linear forwards;z-index:9;
+}
+
+@keyframes floatUp{
+0%{transform:translateY(0);opacity:0;}
+10%{opacity:1;}
+100%{transform:translateY(-120vh);opacity:0;}
+}
+</style>
+
+<script>
+/* Enhanced Envelope Logic */
+function openLetter(){
+  document.getElementById('letterScreen').style.display='flex';
+}
+
+/* Floating Compliment Bubbles */
+const compliments=[
+"You are amazing 💗",
+"Stay happy always ✨",
+"You make days brighter 🌸",
+"Such a beautiful soul 💖"
+];
+
+function launchCompliments(){
+  setInterval(()=>{
+    const bubble=document.createElement('div');
+    bubble.className='compliment';
+    bubble.innerText=compliments[Math.floor(Math.random()*compliments.length)];
+    bubble.style.left=Math.random()*80+"vw";
+    document.body.appendChild(bubble);
+    setTimeout(()=>bubble.remove(),8000);
+  },2500);
+}
+
+/* Hook into existing start button WITHOUT removing anything */
+document.getElementById('startBtn')?.addEventListener('click',launchCompliments);
+</script>
+
+
+
+<!-- FINAL SURPRISE SCREEN -->
+<div class="final-screen" id="finalScreen">
+  <div class="final-text">You are truly special, Sanju ✨💖</div>
+</div>
+
+<script>
+/* ===== UPDATED MAIL TYPEWRITER + TOP RIGHT SURPRISE BUTTON ===== */
+function openLetter(){
+  const screen = document.getElementById('letterScreen');
+  if(!screen) return;
+  screen.style.display = 'flex';
+
+  const letterBox = document.querySelector('.letter-box');
+  const textPara = letterBox ? letterBox.querySelector('p') : null;
+
+  /* Add Surprise Button at TOP RIGHT (inside letter) */
+  if(letterBox && !document.getElementById('surpriseBtn')){
+    const btn = document.createElement('button');
+    btn.innerText = 'Surprise ✨';
+    btn.className = 'surprise-btn';
+    btn.id = 'surpriseBtn';
+    btn.style.position = 'absolute';
+    btn.style.top = '20px';
+    btn.style.right = '20px';
+    btn.onclick = showFinalSurprise;
+    letterBox.appendChild(btn);
+  }
+
+  /* TYPEWRITER EFFECT FOR LETTER (reliable) */
+  if(textPara && !textPara.dataset.typewriterDone){
+    const originalText = textPara.innerText;
+    textPara.innerText = '';
+    textPara.dataset.typewriterDone = 'true';
+
+    let i = 0;
+    function typeWriter(){
+      if(i < originalText.length){
+        textPara.innerText += originalText.charAt(i);
+        i++;
+        setTimeout(typeWriter, 24);
+      }
+    }
+    typeWriter();
+  }
+}
+
+/* FINAL STAR GLIMMER SCREEN */
+function showFinalSurprise(){
+  const finalScreen = document.getElementById('finalScreen');
+  finalScreen.style.display = 'flex';
+
+  /* create small glimmer stars */
+  for(let i = 0; i < 140; i++){
+    const star = document.createElement('div');
+    star.className = 'star';
+    star.style.left = Math.random() * 100 + 'vw';
+    star.style.top = Math.random() * 100 + 'vh';
+    star.style.animationDelay = (Math.random() * 2) + 's';
+    finalScreen.appendChild(star);
+  }
+}
+</script>
+
+</body>
+</html>
